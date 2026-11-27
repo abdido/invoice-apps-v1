@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">InvoiceKu</string>
+    <string name="title_activity_main">InvoiceKu</string>
+    <string name="package_name">id.invoiceku.app</string>
+    <string name="custom_url_scheme">id.invoiceku.app</string>
+</resources>

@@ -1,0 +1,11 @@
+{
+  "appId": "id.invoiceku.app",
+  "appName": "InvoiceKu",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK",
+      "initialViewportFitValueHint": "cover"
+    }
+  }
+}

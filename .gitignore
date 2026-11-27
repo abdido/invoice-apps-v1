@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+!.env.example
+.kotlin/
+*.jks
+*.keystore
+android/key.properties
+android/app/google-services.json
+android/local.properties
+output/android/
